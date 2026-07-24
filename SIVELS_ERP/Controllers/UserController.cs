@@ -1,0 +1,93 @@
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using SIVELS_ERP.Data;
+using SIVELS_ERP.DTOs;
+using SIVELS_ERP.Models;
+
+namespace SIVELS_ERP.Controllers
+{
+    [ApiController]
+    [Route("api/user")]
+    public class UserController : ControllerBase
+    {
+        private readonly ApplicationDbContext _context;
+
+        public UserController(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        [HttpPost("login")]
+        public async Task<IActionResult> Login([FromBody] UserLoginRequest request)
+        {
+            var user = await _context.Users
+                .Include(u => u.CustomerMaster)
+                .FirstOrDefaultAsync(u => u.MobileNumber == request.MobileNumber);
+
+            if (user == null)
+                return NotFound(new { message = "No account found with this mobile number." });
+
+            return Ok(new
+            {
+                message = "Login successful",
+                userId = user.UserId,
+                mobileNumber = user.MobileNumber,
+                customer = user.CustomerMaster
+            });
+        }
+
+        [HttpPost("register")]
+        public async Task<IActionResult> Register([FromBody] CustomerRegistrationRequest request)
+        {
+            using var transaction = await _context.Database.BeginTransactionAsync();
+            try
+            {
+                var existingUser = await _context.Users
+                    .FirstOrDefaultAsync(u => u.MobileNumber == request.MobileNumber);
+
+                if (existingUser != null)
+                    return BadRequest(new { message = "Mobile number already registered." });
+
+                var user = new User
+                {
+                    MobileNumber = request.MobileNumber,
+                    IsMobileVerified = true
+                };
+
+                _context.Users.Add(user);
+                await _context.SaveChangesAsync();
+
+                var customer = new CustomerMaster
+                {
+                    UserId = user.UserId,
+                    FirstName = request.FirstName,
+                    LastName = request.LastName,
+                    DateOfBirth = request.DateOfBirth,
+                    Gender = request.Gender,
+                    MaritalStatus = request.MaritalStatus,
+                    MobileNumber = request.MobileNumber,
+                    Email = request.Email,
+                    CurrentAddress = request.CurrentAddress,
+                    PermanentAddress = request.PermanentAddress,
+                    EmployerName = request.EmployerName,
+                    Designation = request.Designation,
+                    Salary = request.Salary,
+                    GSTNumber = request.GSTNumber,
+                    AnnualTurnover = request.AnnualTurnover,
+                    NatureOfBusiness = request.NatureOfBusiness
+                };
+
+                _context.CustomerMasters.Add(customer);
+                await _context.SaveChangesAsync();
+                await transaction.CommitAsync();
+
+                return Ok(new { message = "Registration successful", userId = user.UserId, customerId = customer.CustomerId });
+            }
+            catch
+            {
+                await transaction.RollbackAsync();
+                throw;
+            }
+        }
+    }
+}
