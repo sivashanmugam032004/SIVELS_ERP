@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using SIVELS_ERP.Data;
 using SIVELS_ERP.DTOs;
@@ -27,13 +27,24 @@ namespace SIVELS_ERP.Controllers
             if (user == null)
                 return NotFound(new { message = "No account found with this mobile number." });
 
-            return Ok(new
+            var response = new LoginResponseDto
             {
-                message = "Login successful",
-                userId = user.UserId,
-                mobileNumber = user.MobileNumber,
-                customer = user.CustomerMaster
-            });
+                Message = "Login successful",
+                UserId = user.UserId,
+                MobileNumber = user.MobileNumber,
+                Customer = user.CustomerMaster != null ? new CustomerResponseDto
+                {
+                    CustomerId = user.CustomerMaster.CustomerId,
+                    FirstName = user.CustomerMaster.FirstName,
+                    LastName = user.CustomerMaster.LastName,
+                    Email = user.CustomerMaster.Email,
+                    MobileNumber = user.CustomerMaster.MobileNumber,
+                    Gender = user.CustomerMaster.Gender,
+                    MaritalStatus = user.CustomerMaster.MaritalStatus
+                } : null
+            };
+
+            return Ok(response);
         }
 
         [HttpPost("register")]

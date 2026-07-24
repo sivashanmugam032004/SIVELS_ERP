@@ -150,10 +150,10 @@ D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\staticwebassets.build.json.ca
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\staticwebassets.development.json
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\swae.build.ex.cache
-D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.csproj.Up2Date
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.dll
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\refint\SIVELS_ERP.dll
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.pdb
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.genruntimeconfig.cache
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\ref\SIVELS_ERP.dll
+D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.sourcelink.json

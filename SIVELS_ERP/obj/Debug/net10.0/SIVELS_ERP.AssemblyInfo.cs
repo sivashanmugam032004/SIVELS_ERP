@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SIVELS_ERP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a49fe114a7cba9d3c57766ce28427f2a5ba3602")]
 [assembly: System.Reflection.AssemblyProductAttribute("SIVELS_ERP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SIVELS_ERP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

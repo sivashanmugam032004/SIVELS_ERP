@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj": {}
+    "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj": {}
   },
   "projects": {
-    "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj": {
+    "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+        "projectUniqueName": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
         "projectName": "SIVELS_ERP",
-        "projectPath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+        "projectPath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\obj\\",
+        "outputPath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
