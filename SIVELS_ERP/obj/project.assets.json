@@ -3168,11 +3168,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+      "projectUniqueName": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
       "projectName": "SIVELS_ERP",
-      "projectPath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+      "projectPath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\obj\\",
+      "outputPath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

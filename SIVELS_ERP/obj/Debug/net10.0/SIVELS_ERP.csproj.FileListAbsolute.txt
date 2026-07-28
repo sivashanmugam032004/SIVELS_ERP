@@ -157,3 +157,4 @@ D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.pdb
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.genruntimeconfig.cache
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\ref\SIVELS_ERP.dll
 D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\SIVELS_ERP.sourcelink.json
+D:\project\SIVELS_ERP\SIVELS_ERP\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
