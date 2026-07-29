@@ -17,6 +17,30 @@ namespace SIVELS_ERP.Controllers
             _context = context;
         }
 
+        // GET: api/user/list
+        // Returns all users with their linked customer profile (if any).
+        [HttpGet("list")]
+        public async Task<IActionResult> GetUsers()
+        {
+            var users = await _context.Users
+                .Include(u => u.CustomerMaster)
+                .Select(u => new
+                {
+                    u.UserId,
+                    u.MobileNumber,
+                    u.IsMobileVerified,
+                    u.IsActive,
+                    u.CreatedDate,
+                    u.UpdatedDate,
+                    CustomerName = u.CustomerMaster != null
+                        ? u.CustomerMaster.FirstName + " " + u.CustomerMaster.LastName
+                        : null
+                })
+                .ToListAsync();
+
+            return Ok(users);
+        }
+
         [HttpPost("login")]
         public async Task<IActionResult> Login([FromBody] UserLoginRequest request)
         {

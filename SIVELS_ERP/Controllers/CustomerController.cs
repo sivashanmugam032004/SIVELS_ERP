@@ -24,5 +24,17 @@ namespace SIVELS_ERP.Controllers
             if (customer == null) return NotFound();
             return Ok(customer);
         }
+
+        // GET: api/customer/by-user/5
+        // Looks up a customer profile by UserId instead of CustomerId.
+        [HttpGet("by-user/{userId}")]
+        public async Task<IActionResult> GetProfileByUserId(int userId)
+        {
+            var customer = await _context.CustomerMasters
+                .FirstOrDefaultAsync(cm => cm.UserId == userId);
+
+            if (customer == null) return NotFound();
+            return Ok(customer);
+        }
     }
 }

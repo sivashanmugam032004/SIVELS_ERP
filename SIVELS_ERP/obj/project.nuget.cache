@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SPHGoFtHDGY=",
+  "dgSpecHash": "KGGix4fKk3c=",
   "success": true,
-  "projectFilePath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+  "projectFilePath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\admin\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
@@ -59,9 +59,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+      "projectPath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
       "warningLevel": 1,
-      "filePath": "d:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
+      "filePath": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\SIVELS_ERP.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"
