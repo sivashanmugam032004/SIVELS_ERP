@@ -3,40 +3,68 @@
   "WorkspaceRootPath": "D:\\project\\SIVELS_ERP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\userrolescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\userrolescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\rolescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\rolescontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\dtos\\customerregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\dtos\\customerregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\controllers\\permissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\controllers\\permissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\customermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\customermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{459CF1C3-D1A7-4A7C-9E01-E544C1DB77CA}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\dtos\\customerregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\dtos\\customerregistrationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\customermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\customermaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|d:\\project\\sivels_erp\\sivels_erp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D694F617-2393-4695-1BDB-B51A77B925FB}|SIVELS_ERP\\SIVELS_ERP.csproj|solutionrelative:sivels_erp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 27,
+          "SelectedChildIndex": 21,
           "Children": [
             {
               "$type": "Bookmark",
@@ -118,15 +146,7 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
               "$type": "Bookmark",
@@ -134,91 +154,73 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\appsettings.json",
-              "RelativeDocumentMoniker": "SIVELS_ERP\\appsettings.json",
-              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\appsettings.json",
-              "RelativeToolTip": "SIVELS_ERP\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-07-24T08:17:08.569Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Program.cs",
-              "RelativeDocumentMoniker": "SIVELS_ERP\\Program.cs",
-              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Program.cs",
-              "RelativeToolTip": "SIVELS_ERP\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAADwvxwAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:16:42.427Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CustomerRegistrationRequest.cs",
-              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
-              "RelativeDocumentMoniker": "SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
-              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
-              "RelativeToolTip": "SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:15:17.15Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "AuthDtos.cs",
-              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\AuthDtos.cs",
-              "RelativeDocumentMoniker": "SIVELS_ERP\\DTOs\\AuthDtos.cs",
-              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\AuthDtos.cs",
-              "RelativeToolTip": "SIVELS_ERP\\DTOs\\AuthDtos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:14:55.048Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "SIVELS_ERP\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "SIVELS_ERP\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:13:44.173Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "CustomerController.cs",
               "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\CustomerController.cs",
               "RelativeDocumentMoniker": "SIVELS_ERP\\Controllers\\CustomerController.cs",
               "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\CustomerController.cs",
               "RelativeToolTip": "SIVELS_ERP\\Controllers\\CustomerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-24T08:12:48.138Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PermissionsController.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\PermissionsController.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Controllers\\PermissionsController.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\PermissionsController.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Controllers\\PermissionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T09:12:44.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UserRolesController .cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\UserRolesController .cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Controllers\\UserRolesController .cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\UserRolesController .cs",
+              "RelativeToolTip": "SIVELS_ERP\\Controllers\\UserRolesController .cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T09:30:29.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RolesController .cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\RolesController .cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Controllers\\RolesController .cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\RolesController .cs",
+              "RelativeToolTip": "SIVELS_ERP\\Controllers\\RolesController .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T09:28:56.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "UserController.cs",
               "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "SIVELS_ERP\\Controllers\\UserController.cs",
               "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Controllers\\UserController.cs",
               "RelativeToolTip": "SIVELS_ERP\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-24T08:12:15.311Z",
               "EditorCaption": ""
@@ -226,6 +228,114 @@
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T08:13:44.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Program.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Program.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Program.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T08:16:42.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\UserRole.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\UserRole.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Models\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:48:01.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\RolePermission.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\RolePermission.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\RolePermission.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Models\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:47:08.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\Role.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\Role.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:46:17.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\Permission.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\Permission.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\Permission.cs",
+              "RelativeToolTip": "SIVELS_ERP\\Models\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T07:21:55.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\appsettings.json",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\appsettings.json",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\appsettings.json",
+              "RelativeToolTip": "SIVELS_ERP\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-24T08:17:08.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerRegistrationRequest.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
+              "RelativeToolTip": "SIVELS_ERP\\DTOs\\CustomerRegistrationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T08:15:17.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "SIVELS_ERP\\DTOs\\AuthDtos.cs",
+              "ToolTip": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "SIVELS_ERP\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T08:14:55.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "CustomerMaster.cs",
               "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\CustomerMaster.cs",
               "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\CustomerMaster.cs",
@@ -233,12 +343,11 @@
               "RelativeToolTip": "SIVELS_ERP\\Models\\CustomerMaster.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:10:11.808Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T08:10:11.808Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "User.cs",
               "DocumentMoniker": "D:\\project\\SIVELS_ERP\\SIVELS_ERP\\Models\\User.cs",
               "RelativeDocumentMoniker": "SIVELS_ERP\\Models\\User.cs",
@@ -246,8 +355,7 @@
               "RelativeToolTip": "SIVELS_ERP\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T08:09:45.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-24T08:09:45.31Z"
             }
           ]
         }

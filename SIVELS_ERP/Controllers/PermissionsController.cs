@@ -22,14 +22,14 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetPermissions()
         {
             var permissions = await _context.Permissions
-                .Select(p => new
+                .Select(permission => new
                 {
-                    p.Id,
-                    p.Name,
-                    p.Description,
-                    p.MenuName,
-                    p.ControllerName,
-                    p.ActionType
+                    permission.Id,
+                    permission.Name,
+                    permission.Description,
+                    permission.MenuName,
+                    permission.ControllerName,
+                    permission.ActionType
                 })
                 .ToListAsync();
 
@@ -96,7 +96,7 @@ namespace SIVELS_ERP.Controllers
 
             // Delete all RolePermission mappings first
             var rolePermissions = await _context.RolePermissions
-                .Where(rp => rp.PermissionId == id)
+                .Where(rolePermission => rolePermission.PermissionId == id)
                 .ToListAsync();
 
             if (rolePermissions.Any())
