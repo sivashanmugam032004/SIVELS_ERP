@@ -22,10 +22,10 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetRoles()
         {
             var roles = await _context.Roles
-                .Select(r => new
+                .Select(role => new
                 {
-                    r.Id,
-                    r.Name
+                    role.Id,
+                    role.Name
                 })
                 .ToListAsync();
 
@@ -77,11 +77,11 @@ namespace SIVELS_ERP.Controllers
             if (role == null) return NotFound();
 
             // Remove dependent RolePermissions
-            var rolePermLinks = _context.RolePermissions.Where(rp => rp.RoleId == id);
-            _context.RolePermissions.RemoveRange(rolePermLinks);
+            var rolePermissionLinks = _context.RolePermissions.Where(rolePermission => rolePermission.RoleId == id);
+            _context.RolePermissions.RemoveRange(rolePermissionLinks);
 
             // Remove dependent UserRoles
-            var userRoleLinks = _context.UserRoles.Where(ur => ur.RoleId == id);
+            var userRoleLinks = _context.UserRoles.Where(userRole => userRole.RoleId == id);
             _context.UserRoles.RemoveRange(userRoleLinks);
 
             _context.Roles.Remove(role);
@@ -99,8 +99,8 @@ namespace SIVELS_ERP.Controllers
             if (role == null) return NotFound();
 
             var permissionIds = await _context.RolePermissions
-                .Where(rp => rp.RoleId == id)
-                .Select(rp => rp.PermissionId)
+                .Where(rolePermission => rolePermission.RoleId == id)
+                .Select(rolePermission => rolePermission.PermissionId)
                 .ToListAsync();
 
             return Ok(permissionIds);
@@ -115,7 +115,7 @@ namespace SIVELS_ERP.Controllers
             if (role == null) return NotFound();
 
             // Remove existing assignments for this role
-            var existingLinks = _context.RolePermissions.Where(rp => rp.RoleId == id);
+            var existingLinks = _context.RolePermissions.Where(rolePermission => rolePermission.RoleId == id);
             _context.RolePermissions.RemoveRange(existingLinks);
 
             // Add the new set

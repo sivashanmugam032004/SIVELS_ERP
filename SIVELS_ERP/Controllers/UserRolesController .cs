@@ -23,10 +23,10 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetUserRoles()
         {
             var userRoles = await _context.UserRoles
-                .Select(ur => new
+                .Select(userRole => new
                 {
-                    ur.UserId,
-                    ur.RoleId
+                    userRole.UserId,
+                    userRole.RoleId
                 })
                 .ToListAsync();
 
@@ -39,8 +39,8 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetRolesForUser(int userId)
         {
             var roleIds = await _context.UserRoles
-                .Where(ur => ur.UserId == userId)
-                .Select(ur => ur.RoleId)
+                .Where(userRole => userRole.UserId == userId)
+                .Select(userRole => userRole.RoleId)
                 .ToListAsync();
 
             return Ok(roleIds);
@@ -53,15 +53,15 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetUserRolesDetailed()
         {
             var userRoles = await (
-                from ur in _context.UserRoles
-                join role in _context.Roles on ur.RoleId equals role.Id
-                join cm in _context.CustomerMasters on ur.UserId equals cm.UserId into cmJoin
-                from cm in cmJoin.DefaultIfEmpty()
+                from userRole in _context.UserRoles
+                join role in _context.Roles on userRole.RoleId equals role.Id
+                join customerMaster in _context.CustomerMasters on userRole.UserId equals customerMaster.UserId into customerJoin
+                from customerMaster in customerJoin.DefaultIfEmpty()
                 select new
                 {
-                    ur.UserId,
-                    UserName = cm != null ? (cm.FirstName + " " + cm.LastName) : null,
-                    ur.RoleId,
+                    userRole.UserId,
+                    UserName = customerMaster != null ? (customerMaster.FirstName + " " + customerMaster.LastName) : null,
+                    userRole.RoleId,
                     RoleName = role.Name
                 })
                 .ToListAsync();
@@ -75,12 +75,12 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetRolesForUserDetailed(int userId)
         {
             var customer = await _context.CustomerMasters
-                .FirstOrDefaultAsync(cm => cm.UserId == userId);
+                .FirstOrDefaultAsync(customerMaster => customerMaster.UserId == userId);
 
             var roles = await (
-                from ur in _context.UserRoles
-                join role in _context.Roles on ur.RoleId equals role.Id
-                where ur.UserId == userId
+                from userRole in _context.UserRoles
+                join role in _context.Roles on userRole.RoleId equals role.Id
+                where userRole.UserId == userId
                 select new { role.Id, role.Name })
                 .ToListAsync();
 
@@ -98,8 +98,8 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetUsersForRole(int roleId)
         {
             var userIds = await _context.UserRoles
-                .Where(ur => ur.RoleId == roleId)
-                .Select(ur => ur.UserId)
+                .Where(userRole => userRole.RoleId == roleId)
+                .Select(userRole => userRole.UserId)
                 .ToListAsync();
 
             return Ok(userIds);
@@ -112,14 +112,14 @@ namespace SIVELS_ERP.Controllers
         {
             // Validate role IDs exist
             var validRoleIds = await _context.Roles
-                .Where(r => roleIds.Contains(r.Id))
-                .Select(r => r.Id)
+                .Where(role => roleIds.Contains(role.Id))
+                .Select(role => role.Id)
                 .ToListAsync();
 
             if (validRoleIds.Count != roleIds.Distinct().Count())
                 return BadRequest(new { status = false, message = "One or more Role IDs are invalid" });
 
-            var existingLinks = _context.UserRoles.Where(ur => ur.UserId == userId);
+            var existingLinks = _context.UserRoles.Where(userRole => userRole.UserId == userId);
             _context.UserRoles.RemoveRange(existingLinks);
 
             foreach (var roleId in roleIds.Distinct())
@@ -143,25 +143,25 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetPermissionsForUser(int userId)
         {
             var roleIds = await _context.UserRoles
-                .Where(ur => ur.UserId == userId)
-                .Select(ur => ur.RoleId)
+                .Where(userRole => userRole.UserId == userId)
+                .Select(userRole => userRole.RoleId)
                 .ToListAsync();
 
             if (!roleIds.Any())
                 return Ok(new List<object>());
 
             var permissions = await (
-                from rp in _context.RolePermissions
-                join p in _context.Permissions on rp.PermissionId equals p.Id
-                where roleIds.Contains(rp.RoleId)
+                from rolePermission in _context.RolePermissions
+                join permission in _context.Permissions on rolePermission.PermissionId equals permission.Id
+                where roleIds.Contains(rolePermission.RoleId)
                 select new
                 {
-                    p.Id,
-                    p.Name,
-                    p.Description,
-                    p.MenuName,
-                    p.ControllerName,
-                    p.ActionType
+                    permission.Id,
+                    permission.Name,
+                    permission.Description,
+                    permission.MenuName,
+                    permission.ControllerName,
+                    permission.ActionType
                 })
                 .Distinct()
                 .ToListAsync();
@@ -176,39 +176,39 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetPermissionsForUserDetailed(int userId)
         {
             var customer = await _context.CustomerMasters
-                .FirstOrDefaultAsync(cm => cm.UserId == userId);
+                .FirstOrDefaultAsync(customerMaster => customerMaster.UserId == userId);
 
             var roles = await (
-                from ur in _context.UserRoles
-                join role in _context.Roles on ur.RoleId equals role.Id
-                where ur.UserId == userId
+                from userRole in _context.UserRoles
+                join role in _context.Roles on userRole.RoleId equals role.Id
+                where userRole.UserId == userId
                 select new { role.Id, role.Name })
                 .ToListAsync();
 
-            var roleIds = roles.Select(r => r.Id).ToList();
+            var roleIds = roles.Select(role => role.Id).ToList();
 
             var permissions = await (
-                from rp in _context.RolePermissions
-                join p in _context.Permissions on rp.PermissionId equals p.Id
-                where roleIds.Contains(rp.RoleId)
+                from rolePermission in _context.RolePermissions
+                join permission in _context.Permissions on rolePermission.PermissionId equals permission.Id
+                where roleIds.Contains(rolePermission.RoleId)
                 select new
                 {
-                    p.Id,
-                    p.Name,
-                    p.Description,
-                    p.MenuName,
-                    p.ControllerName,
-                    p.ActionType
+                    permission.Id,
+                    permission.Name,
+                    permission.Description,
+                    permission.MenuName,
+                    permission.ControllerName,
+                    permission.ActionType
                 })
                 .Distinct()
                 .ToListAsync();
 
             var menus = permissions
-                .GroupBy(p => p.MenuName)
-                .Select(g => new
+                .GroupBy(permission => permission.MenuName)
+                .Select(group => new
                 {
-                    MenuName = g.Key,
-                    Permissions = g.ToList()
+                    MenuName = group.Key,
+                    Permissions = group.ToList()
                 })
                 .ToList();
 
@@ -227,7 +227,7 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> RemoveRoleFromUser(int userId, int roleId)
         {
             var link = await _context.UserRoles
-                .FirstOrDefaultAsync(ur => ur.UserId == userId && ur.RoleId == roleId);
+                .FirstOrDefaultAsync(userRole => userRole.UserId == userId && userRole.RoleId == roleId);
 
             if (link == null) return NotFound();
 

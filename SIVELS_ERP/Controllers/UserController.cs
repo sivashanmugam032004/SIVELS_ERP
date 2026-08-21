@@ -23,17 +23,17 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> GetUsers()
         {
             var users = await _context.Users
-                .Include(u => u.CustomerMaster)
-                .Select(u => new
+                .Include(user => user.CustomerMaster)
+                .Select(user => new
                 {
-                    u.UserId,
-                    u.MobileNumber,
-                    u.IsMobileVerified,
-                    u.IsActive,
-                    u.CreatedDate,
-                    u.UpdatedDate,
-                    CustomerName = u.CustomerMaster != null
-                        ? u.CustomerMaster.FirstName + " " + u.CustomerMaster.LastName
+                    user.UserId,
+                    user.MobileNumber,
+                    user.IsMobileVerified,
+                    user.IsActive,
+                    user.CreatedDate,
+                    user.UpdatedDate,
+                    CustomerName = user.CustomerMaster != null
+                        ? user.CustomerMaster.FirstName + " " + user.CustomerMaster.LastName
                         : null
                 })
                 .ToListAsync();
@@ -45,8 +45,8 @@ namespace SIVELS_ERP.Controllers
         public async Task<IActionResult> Login([FromBody] UserLoginRequest request)
         {
             var user = await _context.Users
-                .Include(u => u.CustomerMaster)
-                .FirstOrDefaultAsync(u => u.MobileNumber == request.MobileNumber);
+                .Include(account => account.CustomerMaster)
+                .FirstOrDefaultAsync(account => account.MobileNumber == request.MobileNumber);
 
             if (user == null)
                 return NotFound(new { message = "No account found with this mobile number." });
@@ -78,7 +78,7 @@ namespace SIVELS_ERP.Controllers
             try
             {
                 var existingUser = await _context.Users
-                    .FirstOrDefaultAsync(u => u.MobileNumber == request.MobileNumber);
+                    .FirstOrDefaultAsync(account => account.MobileNumber == request.MobileNumber);
 
                 if (existingUser != null)
                     return BadRequest(new { message = "Mobile number already registered." });

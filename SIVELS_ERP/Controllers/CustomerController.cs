@@ -30,11 +30,11 @@ namespace SIVELS_ERP.Controllers
         [HttpGet("by-user/{userId}")]
         public async Task<IActionResult> GetProfileByUserId(int userId)
         {
-            var customer = await _context.CustomerMasters
-                .FirstOrDefaultAsync(cm => cm.UserId == userId);
+            var customerProfile = await _context.CustomerMasters
+                .FirstOrDefaultAsync(customerMaster => customerMaster.UserId == userId);
 
-            if (customer == null) return NotFound();
-            return Ok(customer);
+            if (customerProfile == null) return NotFound();
+            return Ok(customerProfile);
         }
     }
 }
