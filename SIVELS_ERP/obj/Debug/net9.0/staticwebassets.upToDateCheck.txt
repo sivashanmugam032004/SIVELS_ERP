@@ -1,0 +1,2 @@
+wwwroot\uploads\agents\1\aadhaar\aadhaar_20260825095013.jpg
+wwwroot\uploads\agents\1\profile\profile_20260825095152.jpg
